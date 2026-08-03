@@ -1,0 +1,38 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1784825058.610840   17897 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1784825064.856184   17897 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+/usr/local/lib/python3.12/dist-packages/statsmodels/base/model.py:607: ConvergenceWarning: Maximum Likelihood optimization failed to converge. Check mle_retvals
+  warnings.warn("Maximum Likelihood optimization failed to "
+/usr/local/lib/python3.12/dist-packages/statsmodels/base/model.py:607: ConvergenceWarning: Maximum Likelihood optimization failed to converge. Check mle_retvals
+  warnings.warn("Maximum Likelihood optimization failed to "
+Selected ARIMA order via AIC on 1965-2009: (0, 1, 0) (AIC=-19.39)  [1.1s]
+Year 2010: actual=8.808 | ARIMA=8.570 | ETS=8.611 | RandomForest=8.266 | XGBoost=8.174 | SVR=8.535 | LSTM=7.829 | GRU=7.900 | Hybrid_ARIMA_LSTM=8.570
+Year 2011: actual=8.989 | ARIMA=8.808 | ETS=8.852 | RandomForest=8.598 | XGBoost=8.479 | SVR=8.471 | LSTM=8.104 | GRU=8.261 | Hybrid_ARIMA_LSTM=8.846
+/usr/local/lib/python3.12/dist-packages/statsmodels/base/model.py:607: ConvergenceWarning: Maximum Likelihood optimization failed to converge. Check mle_retvals
+  warnings.warn("Maximum Likelihood optimization failed to "
+Year 2012: actual=9.423 | ARIMA=8.989 | ETS=9.035 | RandomForest=8.844 | XGBoost=8.855 | SVR=8.544 | LSTM=8.230 | GRU=8.307 | Hybrid_ARIMA_LSTM=9.038
+Year 2013: actual=9.856 | ARIMA=9.423 | ETS=9.575 | RandomForest=9.208 | XGBoost=9.408 | SVR=9.392 | LSTM=8.596 | GRU=8.773 | Hybrid_ARIMA_LSTM=9.469
+Year 2014: actual=10.222 | ARIMA=9.856 | ETS=10.095 | RandomForest=9.619 | XGBoost=9.838 | SVR=9.453 | LSTM=8.904 | GRU=9.185 | Hybrid_ARIMA_LSTM=9.901
+Year 2015: actual=10.499 | ARIMA=10.222 | ETS=10.524 | RandomForest=10.017 | XGBoost=10.205 | SVR=9.910 | LSTM=9.242 | GRU=9.592 | Hybrid_ARIMA_LSTM=10.268
+Year 2016: actual=10.930 | ARIMA=10.499 | ETS=10.786 | RandomForest=10.355 | XGBoost=10.480 | SVR=10.130 | LSTM=9.753 | GRU=10.090 | Hybrid_ARIMA_LSTM=10.558
+Year 2017: actual=11.356 | ARIMA=10.930 | ETS=11.216 | RandomForest=10.717 | XGBoost=10.911 | SVR=10.653 | LSTM=10.104 | GRU=10.482 | Hybrid_ARIMA_LSTM=10.987
+Year 2018: actual=11.741 | ARIMA=11.356 | ETS=11.688 | RandomForest=11.117 | XGBoost=11.334 | SVR=11.047 | LSTM=10.172 | GRU=10.612 | Hybrid_ARIMA_LSTM=11.422
+Year 2019: actual=12.238 | ARIMA=11.741 | ETS=12.097 | RandomForest=11.528 | XGBoost=11.720 | SVR=11.394 | LSTM=11.104 | GRU=11.352 | Hybrid_ARIMA_LSTM=11.804
+Year 2020: actual=13.455 | ARIMA=12.238 | ETS=12.631 | RandomForest=11.950 | XGBoost=12.216 | SVR=11.977 | LSTM=11.642 | GRU=11.865 | Hybrid_ARIMA_LSTM=12.332
+Year 2021: actual=13.471 | ARIMA=13.455 | ETS=14.054 | RandomForest=12.891 | XGBoost=13.428 | SVR=13.686 | LSTM=12.436 | GRU=12.654 | Hybrid_ARIMA_LSTM=13.527
+
+Saved walk-forward predictions.
+    Year  Actual   ARIMA     ETS  RandomForest  XGBoost     SVR    LSTM     GRU  Hybrid_ARIMA_LSTM  Stacking_Ensemble
+0   2010   8.808   8.570   8.611         8.266    8.174   8.535   7.829   7.900              8.570              8.625
+1   2011   8.989   8.808   8.852         8.598    8.479   8.471   8.104   8.261              8.846              9.144
+2   2012   9.423   8.989   9.035         8.844    8.855   8.544   8.230   8.307              9.038              9.411
+3   2013   9.856   9.423   9.575         9.208    9.408   9.392   8.596   8.773              9.469              9.919
+4   2014  10.222   9.856  10.095         9.619    9.838   9.453   8.904   9.185              9.901             10.190
+5   2015  10.499  10.222  10.524        10.017   10.205   9.910   9.242   9.592             10.268             10.543
+6   2016  10.930  10.499  10.786        10.355   10.480  10.130   9.753  10.090             10.558             11.104
+7   2017  11.356  10.930  11.216        10.717   10.911  10.653  10.104  10.482             10.987             11.428
+8   2018  11.741  11.356  11.688        11.117   11.334  11.047  10.172  10.612             11.422             11.179
+9   2019  12.238  11.741  12.097        11.528   11.720  11.394  11.104  11.352             11.804             12.542
+10  2020  13.455  12.238  12.631        11.950   12.216  11.977  11.642  11.865             12.332             12.618
+11  2021  13.471  13.455  14.054        12.891   13.428  13.686  12.436  12.654             13.527             14.186

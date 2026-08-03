@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "latex": "$\\phi(B)(1-B)^d y_t = \\theta(B)\\varepsilon_t$",
+    "desc": "ARIMA(p,d,q) general form"
+  },
+  {
+    "id": 2,
+    "latex": "$\\nabla y_t = y_t - y_{t-1} = (1-B)y_t$",
+    "desc": "First-difference / backshift operator"
+  },
+  {
+    "id": 3,
+    "latex": "$y_t = c + \\sum_{i=1}^{p}\\phi_i\\, y_{t-i} + \\varepsilon_t$",
+    "desc": "Autoregressive AR(p) component"
+  },
+  {
+    "id": 4,
+    "latex": "$y_t = \\mu + \\varepsilon_t + \\sum_{j=1}^{q}\\theta_j\\, \\varepsilon_{t-j}$",
+    "desc": "Moving-average MA(q) component"
+  },
+  {
+    "id": 5,
+    "latex": "$l_t = \\alpha\\, y_t + (1-\\alpha)(l_{t-1}+b_{t-1})$",
+    "desc": "Holt-Winters (ETS) level update"
+  },
+  {
+    "id": 6,
+    "latex": "$b_t = \\beta^{*}(l_t - l_{t-1}) + (1-\\beta^{*})\\,b_{t-1}$",
+    "desc": "Holt-Winters (ETS) trend update"
+  },
+  {
+    "id": 7,
+    "latex": "$\\hat y_{t+h|t} = l_t + \\left(\\sum_{i=1}^{h}\\phi^{i}\\right) b_t$",
+    "desc": "Damped-trend ETS forecast, horizon h"
+  },
+  {
+    "id": 8,
+    "latex": "$\\hat f(x) = \\frac{1}{B}\\sum_{b=1}^{B} T_b(x)$",
+    "desc": "Random Forest ensemble prediction"
+  },
+  {
+    "id": 9,
+    "latex": "$\\Delta = \\mathrm{Var}(S) - \\left(\\frac{|S_L|}{|S|}\\mathrm{Var}(S_L) + \\frac{|S_R|}{|S|}\\mathrm{Var}(S_R)\\right)$",
+    "desc": "Regression-tree variance-reduction split criterion"
+  },
+  {
+    "id": 10,
+    "latex": "$\\mathcal{L}(\\phi) = \\sum_{i=1}^{n} l(y_i,\\hat y_i) + \\sum_{k=1}^{K}\\Omega(f_k)$",
+    "desc": "XGBoost regularised objective function"
+  },
+  {
+    "id": 11,
+    "latex": "$\\Omega(f) = \\gamma T + \\frac{1}{2}\\lambda \\sum_{j=1}^{T} w_j^{2}$",
+    "desc": "XGBoost tree-complexity regularisation term"
+  },
+  {
+    "id": 12,
+    "latex": "$F_m(x) = F_{m-1}(x) + \\eta\\, h_m(x)$",
+    "desc": "Additive gradient-boosting update"
+  },
+  {
+    "id": 13,
+    "latex": "$L_{\\varepsilon}(y,\\hat y) = \\max\\!\\left(0,\\, |y-\\hat y| - \\varepsilon\\right)$",
+    "desc": "SVR $\\varepsilon$-insensitive loss"
+  },
+  {
+    "id": 14,
+    "latex": "$K(x,x') = \\exp\\left(-\\gamma \\|x-x'\\|^{2}\\right)$",
+    "desc": "Radial basis function (RBF) kernel"
+  },
+  {
+    "id": 15,
+    "latex": "$f_t = \\sigma\\left(W_f\\,[h_{t-1},x_t] + b_f\\right)$",
+    "desc": "LSTM forget gate"
+  },
+  {
+    "id": 16,
+    "latex": "$i_t = \\sigma\\left(W_i\\,[h_{t-1},x_t] + b_i\\right)$",
+    "desc": "LSTM input gate"
+  },
+  {
+    "id": 17,
+    "latex": "$\\tilde C_t = \\tanh\\left(W_C\\,[h_{t-1},x_t] + b_C\\right)$",
+    "desc": "LSTM candidate cell state"
+  },
+  {
+    "id": 18,
+    "latex": "$C_t = f_t \\odot C_{t-1} + i_t \\odot \\tilde C_t$",
+    "desc": "LSTM cell-state update"
+  },
+  {
+    "id": 19,
+    "latex": "$o_t = \\sigma\\left(W_o\\,[h_{t-1},x_t] + b_o\\right)$",
+    "desc": "LSTM output gate"
+  },
+  {
+    "id": 20,
+    "latex": "$h_t = o_t \\odot \\tanh(C_t)$",
+    "desc": "LSTM hidden-state output"
+  },
+  {
+    "id": 21,
+    "latex": "$z_t = \\sigma\\left(W_z\\,[h_{t-1},x_t]\\right)$",
+    "desc": "GRU update gate"
+  },
+  {
+    "id": 22,
+    "latex": "$r_t = \\sigma\\left(W_r\\,[h_{t-1},x_t]\\right)$",
+    "desc": "GRU reset gate"
+  },
+  {
+    "id": 23,
+    "latex": "$\\tilde h_t = \\tanh\\left(W\\,[r_t \\odot h_{t-1},\\, x_t]\\right)$",
+    "desc": "GRU candidate activation"
+  },
+  {
+    "id": 24,
+    "latex": "$h_t = (1-z_t)\\odot h_{t-1} + z_t \\odot \\tilde h_t$",
+    "desc": "GRU hidden-state update"
+  },
+  {
+    "id": 25,
+    "latex": "$y_t = L_t + N_t$",
+    "desc": "Hybrid model decomposition (linear + nonlinear)"
+  },
+  {
+    "id": 26,
+    "latex": "$\\hat y_t = \\hat L_t + \\hat N_t\\,,\\qquad \\hat N_t = \\mathrm{LSTM}(N_{t-1},\\dots,N_{t-k})$",
+    "desc": "Hybrid ARIMA-LSTM combined forecast"
+  },
+  {
+    "id": 27,
+    "latex": "$\\hat y_t = \\sum_{m=1}^{M} w_m\\, f_m(x_t) + b$",
+    "desc": "Stacking-ensemble meta-model"
+  },
+  {
+    "id": 28,
+    "latex": "$\\mathrm{MSE} = \\frac{1}{n}\\sum_{i=1}^{n}(y_i-\\hat y_i)^2$",
+    "desc": "Mean squared error (training loss)"
+  },
+  {
+    "id": 29,
+    "latex": "$\\mathrm{RMSE} = \\sqrt{\\frac{1}{n}\\sum_{i=1}^{n}(y_i-\\hat y_i)^2}$",
+    "desc": "Root mean squared error"
+  },
+  {
+    "id": 30,
+    "latex": "$\\mathrm{MAE} = \\frac{1}{n}\\sum_{i=1}^{n}\\left|y_i-\\hat y_i\\right|$",
+    "desc": "Mean absolute error"
+  },
+  {
+    "id": 31,
+    "latex": "$\\mathrm{MAPE} = \\frac{100\\%}{n}\\sum_{i=1}^{n}\\left|\\frac{y_i-\\hat y_i}{y_i}\\right|$",
+    "desc": "Mean absolute percentage error"
+  },
+  {
+    "id": 32,
+    "latex": "$R^{2} = 1 - \\frac{\\sum_i (y_i-\\hat y_i)^2}{\\sum_i (y_i-\\bar y)^2}$",
+    "desc": "Coefficient of determination"
+  },
+  {
+    "id": 33,
+    "latex": "$x' = \\frac{x-\\min(x)}{\\max(x)-\\min(x)}$",
+    "desc": "Min-max normalisation"
+  },
+  {
+    "id": 34,
+    "latex": "$\\sigma(x) = \\frac{1}{1+e^{-x}}$",
+    "desc": "Logistic sigmoid activation"
+  },
+  {
+    "id": 35,
+    "latex": "$\\mathrm{CAGR} = \\left(\\frac{V_f}{V_i}\\right)^{1/n} - 1$",
+    "desc": "Compound annual growth rate"
+  },
+  {
+    "id": 36,
+    "latex": "$y(t) = \\frac{K}{1+e^{-r(t-t_0)}}$",
+    "desc": "Logistic technology-diffusion growth curve"
+  }
+]

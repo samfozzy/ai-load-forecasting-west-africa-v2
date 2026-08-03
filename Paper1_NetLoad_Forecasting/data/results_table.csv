@@ -1,0 +1,6 @@
+,RMSE,MAE,MAPE,nRMSE
+Persistence (naive),3.798,2.89,9.137,9.757
+Holt-Winters (seasonal exp. smoothing),5.525,4.816,13.912,14.195
+XGBoost,2.291,1.72,5.74,5.886
+LSTM,2.862,2.294,6.6,7.353
+"TFT-lite (proposed, explainable)",2.31,1.719,5.788,5.935

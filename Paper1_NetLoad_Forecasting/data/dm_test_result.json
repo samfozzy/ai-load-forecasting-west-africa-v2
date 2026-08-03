@@ -1,0 +1,15 @@
+{
+  "vs_best_baseline": {
+    "name": "XGBoost",
+    "dm_stat": 0.4563292246326565,
+    "p_value": 0.6481532516225308
+  },
+  "vs_lstm": {
+    "dm_stat": -12.624926472994133,
+    "p_value": 0.0
+  },
+  "vs_persistence": {
+    "dm_stat": -10.767597122954742,
+    "p_value": 0.0
+  }
+}

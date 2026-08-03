@@ -1,0 +1,14 @@
+feature,importance
+ImportQty_lag1,0.4120355
+country_mean_import,0.18372348
+Import_Value_lag1,0.1428548
+has_Export_Quantity,0.05751451
+Export_Quantity_lag1,0.042950287
+ImportQty_lag2,0.03642815
+country_std_import,0.026346419
+ImportQty_lag3,0.024007253
+has_Agricultural_Use,0.01838703
+Agricultural_Use_lag1,0.017827908
+Production_lag1,0.015789308
+year_trend,0.011532376
+has_Production,0.010603156

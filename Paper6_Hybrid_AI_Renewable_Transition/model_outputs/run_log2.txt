@@ -1,0 +1,62 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1784825426.123010    1653 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1784825427.924029    1653 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+            Model   RMSE    MAE  MAPE (%)     R2
+              ETS 0.3399 0.2533    2.2344 0.9501
+Stacking_Ensemble 0.3787 0.2629    2.1949 0.9380
+Hybrid_ARIMA_LSTM 0.4435 0.3649    3.2774 0.9150
+            ARIMA 0.4933 0.4084    3.6774 0.8948
+          XGBoost 0.5621 0.4950    4.6057 0.8635
+     RandomForest 0.7089 0.6564    5.9334 0.7828
+              SVR 0.7545 0.6857    6.2454 0.7539
+              GRU 1.0163 0.9929    9.1781 0.5536
+             LSTM 1.2626 1.2394   11.4048 0.3110
+/usr/local/lib/python3.12/dist-packages/statsmodels/base/model.py:607: ConvergenceWarning: Maximum Likelihood optimization failed to converge. Check mle_retvals
+  warnings.warn("Maximum Likelihood optimization failed to "
+/usr/local/lib/python3.12/dist-packages/statsmodels/base/model.py:607: ConvergenceWarning: Maximum Likelihood optimization failed to converge. Check mle_retvals
+  warnings.warn("Maximum Likelihood optimization failed to "
+/usr/local/lib/python3.12/dist-packages/statsmodels/base/model.py:607: ConvergenceWarning: Maximum Likelihood optimization failed to converge. Check mle_retvals
+  warnings.warn("Maximum Likelihood optimization failed to "
+/usr/local/lib/python3.12/dist-packages/statsmodels/base/model.py:607: ConvergenceWarning: Maximum Likelihood optimization failed to converge. Check mle_retvals
+  warnings.warn("Maximum Likelihood optimization failed to "
+/usr/local/lib/python3.12/dist-packages/statsmodels/base/model.py:607: ConvergenceWarning: Maximum Likelihood optimization failed to converge. Check mle_retvals
+  warnings.warn("Maximum Likelihood optimization failed to "
+/usr/local/lib/python3.12/dist-packages/statsmodels/base/model.py:607: ConvergenceWarning: Maximum Likelihood optimization failed to converge. Check mle_retvals
+  warnings.warn("Maximum Likelihood optimization failed to "
+/usr/local/lib/python3.12/dist-packages/statsmodels/base/model.py:607: ConvergenceWarning: Maximum Likelihood optimization failed to converge. Check mle_retvals
+  warnings.warn("Maximum Likelihood optimization failed to "
+/usr/local/lib/python3.12/dist-packages/statsmodels/base/model.py:607: ConvergenceWarning: Maximum Likelihood optimization failed to converge. Check mle_retvals
+  warnings.warn("Maximum Likelihood optimization failed to "
+/usr/local/lib/python3.12/dist-packages/statsmodels/base/model.py:607: ConvergenceWarning: Maximum Likelihood optimization failed to converge. Check mle_retvals
+  warnings.warn("Maximum Likelihood optimization failed to "
+/usr/local/lib/python3.12/dist-packages/statsmodels/base/model.py:607: ConvergenceWarning: Maximum Likelihood optimization failed to converge. Check mle_retvals
+  warnings.warn("Maximum Likelihood optimization failed to "
+/usr/local/lib/python3.12/dist-packages/statsmodels/base/model.py:607: ConvergenceWarning: Maximum Likelihood optimization failed to converge. Check mle_retvals
+  warnings.warn("Maximum Likelihood optimization failed to "
+/usr/local/lib/python3.12/dist-packages/statsmodels/base/model.py:607: ConvergenceWarning: Maximum Likelihood optimization failed to converge. Check mle_retvals
+  warnings.warn("Maximum Likelihood optimization failed to "
+/usr/local/lib/python3.12/dist-packages/statsmodels/base/model.py:607: ConvergenceWarning: Maximum Likelihood optimization failed to converge. Check mle_retvals
+  warnings.warn("Maximum Likelihood optimization failed to "
+/usr/local/lib/python3.12/dist-packages/statsmodels/base/model.py:607: ConvergenceWarning: Maximum Likelihood optimization failed to converge. Check mle_retvals
+  warnings.warn("Maximum Likelihood optimization failed to "
+Full-sample ARIMA re-selection: order=(0, 2, 2), trend='n' (AIC=-3.74)
+
+Forward forecast 2022-2035:
+ Year  ARIMA    ETS  RandomForest  XGBoost    SVR   LSTM    GRU  Hybrid_ARIMA_LSTM  Stacking_Ensemble
+ 2022 14.164 14.169        13.241   13.453 12.585 14.365 14.214             14.227             15.098
+ 2023 14.721 14.726        13.241   13.453 11.941 15.208 14.809             14.780             15.387
+ 2024 15.278 15.280        13.241   13.453 11.453 16.142 15.400             15.332             15.777
+ 2025 15.836 15.831        13.241   13.453 11.920 16.896 15.888             15.827             15.967
+ 2026 16.393 16.380        13.241   13.453 13.290 17.918 16.429             16.422             16.457
+ 2027 16.950 16.925        13.241   13.453 13.637 18.873 16.918             16.976             16.872
+ 2028 17.508 17.468        13.241   13.453 12.689 19.786 17.371             17.531             17.239
+ 2029 18.065 18.008        13.241   13.453 12.056 20.629 17.784             18.086             17.529
+ 2030 18.622 18.546        13.241   13.453 11.452 21.451 18.166             18.645             17.794
+ 2031 19.180 19.081        13.241   13.453 11.682 22.167 18.505             19.202             17.941
+ 2032 19.737 19.613        13.241   13.453 13.015 22.786 18.807             19.759             17.981
+ 2033 20.294 20.142        13.241   13.453 13.744 23.315 19.072             20.317             17.919
+ 2034 20.852 20.669        13.241   13.453 12.816 23.761 19.303             20.874             17.764
+ 2035 21.409 21.194        13.241   13.453 12.204 24.123 19.502             21.431             17.516
+
+Saved metrics_table.csv and future_forecast_2022_2035.csv

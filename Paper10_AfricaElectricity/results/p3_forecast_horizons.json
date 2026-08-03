@@ -1,0 +1,110 @@
+{
+ "covid_h1": {
+  "Persist": {
+   "MAPE": 6.64,
+   "MASE": 1.215
+  },
+  "Drift": {
+   "MAPE": 9.77,
+   "MASE": 1.744
+  },
+  "Ridge": {
+   "MAPE": 7.41,
+   "MASE": 1.34
+  },
+  "LGBM": {
+   "MAPE": 9.34,
+   "MASE": 1.639
+  }
+ },
+ "covid_h3": {
+  "Persist": {
+   "MAPE": 12.57,
+   "MASE": 1.137
+  },
+  "Drift": {
+   "MAPE": 29.55,
+   "MASE": 2.331
+  },
+  "Ridge": {
+   "MAPE": 15.19,
+   "MASE": 1.3
+  },
+  "LGBM": {
+   "MAPE": 16.84,
+   "MASE": 1.407
+  }
+ },
+ "covid_h5": {
+  "Persist": {
+   "MAPE": 18.46,
+   "MASE": 1.265
+  },
+  "Drift": {
+   "MAPE": 66.57,
+   "MASE": 3.448
+  },
+  "Ridge": {
+   "MAPE": 22.85,
+   "MASE": 1.408
+  },
+  "LGBM": {
+   "MAPE": 25.16,
+   "MASE": 1.586
+  }
+ },
+ "precovid_h1": {
+  "Persist": {
+   "MAPE": 9.78,
+   "MASE": 1.55
+  },
+  "Drift": {
+   "MAPE": 14.14,
+   "MASE": 2.167
+  },
+  "Ridge": {
+   "MAPE": 10.75,
+   "MASE": 1.694
+  },
+  "LGBM": {
+   "MAPE": 11.76,
+   "MASE": 1.977
+  }
+ },
+ "precovid_h3": {
+  "Persist": {
+   "MAPE": 20.17,
+   "MASE": 1.611
+  },
+  "Drift": {
+   "MAPE": 46.99,
+   "MASE": 3.328
+  },
+  "Ridge": {
+   "MAPE": 21.08,
+   "MASE": 1.635
+  },
+  "LGBM": {
+   "MAPE": 21.82,
+   "MASE": 1.837
+  }
+ },
+ "precovid_h5": {
+  "Persist": {
+   "MAPE": 29.9,
+   "MASE": 1.657
+  },
+  "Drift": {
+   "MAPE": 126.88,
+   "MASE": 5.685
+  },
+  "Ridge": {
+   "MAPE": 30.65,
+   "MASE": 1.784
+  },
+  "LGBM": {
+   "MAPE": 26.1,
+   "MASE": 1.641
+  }
+ }
+}
