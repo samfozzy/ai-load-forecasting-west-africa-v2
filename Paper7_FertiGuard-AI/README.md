@@ -1,48 +1,58 @@
 # FertiGuard-AI — Complete Project Package (Final)
 
-Everything produced during the development of "FertiGuard-AI: A Unified Explainable Hybrid
-Artificial Intelligence Framework for Fertilizer Trade Forecasting, Food-Security Vulnerability
-Assessment, Early-Warning Disruption Detection, and Production-Trade-Use Optimization."
+Everything produced during the development of "FertiGuard-AI: explainable hybrid AI for
+fertilizer import forecasting and food-security vulnerability assessment in Sub-Saharan
+Africa."
 
-This is the corrected, final version: real Word equations (not text approximations), figures
-renumbered to match their actual position in the document, redundant in-figure titles removed,
-overlap bugs fixed, and all stylistic em-dashes removed from the prose.
+This package targets **Agricultural Systems** (Elsevier), replacing an earlier version of
+this manuscript that had been prepared for Computers and Electronics in Agriculture. The
+underlying research — data, models, and code — is the same study; the manuscript, framing,
+and figures have been revised and retargeted for the new journal's scope and guidelines.
 
 ## Folder contents
 
 ### manuscript/
-- `FertiGuard-AI_manuscript.docx` — the full manuscript (Word), submission-ready
-- `FertiGuard-AI_manuscript.pdf` — rendered PDF for quick review (26 pages)
+- `FertiGuard-AI_manuscript.docx` — the full manuscript (Word), submission-ready. 9,790 words
+  main text, 27 native Word (OMML) equations, nomenclature table, 13 embedded figures, 4
+  tables, 51 author-date references (all cited in text, none uncited), 7 keywords, 249-word
+  abstract. Declarations included in-file, as required for single-anonymized review.
 
 ### submission/
-- `Cover_Letter.docx` — cover letter addressed to Computers and Electronics in Agriculture
-- `Highlights_CRediT_Declarations.docx` — Highlights, CRediT statement (draft — assign real
-  roles per author), Declaration of Competing Interest, Data Availability, Funding placeholder,
-  ORCID placeholders. Anything in *italics* inside this file still needs your input.
+- `Cover_Letter.docx` / `.pdf` — written for Agricultural Systems' scope specifically
+- `Highlights.docx` — 5 bullets, longest 81 characters (85-character limit)
+- `Declaration_of_Interest_and_CRediT.docx` — competing interest, funding, CRediT, generative-AI
+  declaration, data availability, ethics, ORCIDs
+- `Suggested_Reviewers.docx` — 6 names, no co-authors or shared affiliations
+- `Graphical_Abstract.pdf` / `.tif` — 3180×1272px, h/w = 0.400 exactly as required, RGB
+- `SUBMISSION_CHECKLIST.md` — what still needs filling in (corresponding e-mail, submission
+  date, Zenodo DOI + GitHub URL once the reproducibility archive is deposited) before this
+  goes to Editorial Manager, plus a full compliance check against Agricultural Systems' Guide
+  for Authors
 
 ### figures/
-All 13 figures, full resolution PNG (300 DPI), **named to match their actual Figure number
-in the manuscript** (Figure01 through Figure13, in document reading order):
+All 13 figures, full resolution PNG (300 DPI, RGB, no alpha), **named to match their actual
+Figure number in the manuscript** (Figure01 through Figure13, in document reading order):
 
 | File | Manuscript location |
 |---|---|
-| Figure01_completeness_heatmap.png | Section 3.1 (Data) |
+| Figure01_completeness_heatmap.png | Section 3.1 (Data source and structure) |
 | Figure02_framework_architecture.png | Section 4 (Methodology overview) |
 | Figure03_architecture_schematics.png | Section 4.1 (LSTM cell / ANFIS diagram) |
 | Figure04_model_comparison.png | Section 5.1 (Module 1 results) |
 | Figure05_actual_vs_predicted.png | Section 5.1 |
-| Figure06_feature_importance.png | Section 5.1 |
+| Figure06_shap_attribution.png | Section 4.5 / 5.1 (Explainability layer — SHAP decomposition) |
 | Figure07_training_curves.png | Section 5.1 |
 | Figure08_residuals_histogram.png | Section 5.1 |
 | Figure09_ghana_fivi_trend.png | Section 5.2 (Module 2 results) |
-| Figure10_fivi_2017_ranking.png | Section 5.2 |
+| Figure10_fivi_2016_ranking.png | Section 5.2 |
 | Figure11_fivi_correlation.png | Section 5.2 |
 | Figure12_sentinel_ghana.png | Section 5.3 (Module 3 results) |
 | Figure13_nexus_capacity_gap.png | Section 5.4 (Module 4 results) |
 
-Note: earlier drafts of this package numbered these files by generation order rather than
-document order (e.g. the framework diagram was file "fig01" but appeared as "Figure 2" in the
-text). That mismatch is fixed here — filename number now always equals in-text figure number.
+Two figures changed substantively from the earlier (Computers and Electronics in Agriculture)
+version, not just cosmetically: Figure 6 is now a genuine SHAP attribution decomposition
+(Section 4.5's Explainability layer) rather than generic feature importance, and Figure 10
+now ranks countries on 2016 FIVI values rather than 2017.
 
 ### data/
 - `RAW_FertilizersProduct.csv` — the original uploaded FAO panel (164,468 rows, 2002–2017)
@@ -64,19 +74,21 @@ text). That mismatch is fixed here — filename number now always equals in-text
   - `cnn_bilstm_attn.py` — CNN-BiLSTM-Attention hybrid
   - `anfis_model.py` — Takagi-Sugeno ANFIS neuro-fuzzy model
   - `autoencoder.py` — reconstruction-error autoencoder (Module 3, Sentinel)
-- `manuscript_build/` — the Node.js/docx scripts that generate the manuscript, cover letter,
-  and declarations documents from structured content:
-  - `assemble.js` — entry point; run `node assemble.js` here to rebuild the manuscript docx
+- `manuscript_build/` — the Node.js/docx scripts that generated the *earlier* (Computers and
+  Electronics in Agriculture) manuscript, cover letter, and declarations documents from
+  structured content. Kept for reference and reusable equation/citation-formatting utilities;
+  the current manuscript/submission files above are the up-to-date, submission-ready versions
+  and were not generated by re-running this build:
+  - `assemble.js` — entry point for that earlier build
   - `build_part1.js`–`build_part7.js` — one file per manuscript section
   - `mathHelpers.js` — helper library wrapping docx.js's native OMML Math API (fractions,
-    radicals, summations, sub/superscripts) — this is what makes the equations real, editable
-    Word equations rather than styled text
-  - `equations_1_13.js`, `equations_14_26.js` — all 26 equations built with `mathHelpers.js`
-  - `compag_refs.js` — structured reference data + Computers and Electronics in Agriculture
-    citation-style formatter (alphabetized, author-date)
+    radicals, summations, sub/superscripts) — reusable for future equation-heavy manuscripts
+  - `equations_1_13.js`, `equations_14_26.js` — equations built with `mathHelpers.js`
+  - `compag_refs.js` — reference data + citation formatter, styled for the earlier journal
+    target; Agricultural Systems' reference style/count (51 entries) differs and lives in the
+    current manuscript.docx directly, not regenerated from this script
   - `helpers.js` — shared paragraph/table/image formatting helpers
-  - `*.png` — figures under their original build-order names (what the code actually
-    references internally; see figures/ above for the document-order-named copies)
+  - `*.png` — figures under their original build-order names (superseded by figures/ above)
 
 ## Reproducing the analysis
 
@@ -92,20 +104,22 @@ from cnn_bilstm_attn import CNNBiLSTMAttention
 from autoencoder import Autoencoder
 ```
 
-To rebuild the manuscript itself (e.g. after editing prose or re-running an analysis):
-
-```bash
-cd code/manuscript_build
-npm install docx
-node assemble.js    # writes FertiGuard-AI_manuscript.docx
-```
+**Before the Zenodo DOI is minted** (needed for the manuscript's Data Availability
+statement): the archive referenced in `submission/SUBMISSION_CHECKLIST.md` promises "the
+analysis scripts," but as of this package only the Module 1 pipeline script is confirmed
+alongside the Modules 2–4 *output* CSVs — the Module 2/3/4 pipeline scripts themselves should
+be added to the archive, or the statement narrowed to match what's actually released.
 
 ## Honesty notes carried over from the manuscript
 
-- Built on the 2002–2017 FAOSTAT vintage (see manuscript Section 7, Limitation 1); not the
+- Built on the 2002–2017 FAOSTAT vintage (see manuscript Section 7 limitations); not the
   extended 2002–2023 release, which this environment couldn't retrieve.
-- All 50 references were individually verified against a live source; none fabricated.
+- All 51 references were individually verified against a live source; none fabricated.
 - The Module 1 finding that hybrid deep architectures do not statistically beat gradient
   boosting is reported as found, not adjusted for narrative effect.
-- All 26 equations are genuine OMML Word equation objects (double-click to edit in Word),
+- All 27 equations are genuine OMML Word equation objects (double-click to edit in Word),
   gradient-checked and XML-validated before being placed in the manuscript.
+- Main text runs 9,790 words against Agricultural Systems' recommended (not mandatory) 8,000
+  — noted directly in `SUBMISSION_CHECKLIST.md` along with an optional path to trim it
+  (moving Figures 5, 7, and 8 to supplementary material).
+
