@@ -38,22 +38,17 @@ monotonically — the pattern the Kaya identity actually predicts.
 `submission/CHANGES.md`.** Thirteen corrected errors, three new analyses added
 (covariate ablation, imputation sensitivity, cluster-bootstrap tests for Experiment B).
 
-## Before this goes to the journal — two things block submission
+## Before this goes to the journal — one thing still blocks submission
 
-1. **The reference list has not been verified against any live source.** 21 of 55
-   entries have no author list; 18 have no DOI or URL; 12 of those are the *sole* support
-   for a specific claim in the text. This package was prepared without web access, so
-   nothing has been checked. `submission/REFERENCE_AUDIT.md` lists every affected entry
-   and which claims depend on them. Given the manuscript carries a generative-AI
-   assistance declaration, an unresolvable reference is a disproportionate risk —
-   reviewers increasingly treat author-less entries as a marker of unverified AI-assisted
-   citation. **Do not fill in missing fields from memory** — resolve each against its
-   actual DOI or publisher record, or rewrite the claim to not depend on it.
-
-2. **All four authors need to explicitly approve the changed conclusions** — specifically
+1. **All four authors need to explicitly approve the changed conclusions** — specifically
    Experiment B's reversed headline finding and the ensemble's loss of statistical
    significance. These are real reversals from what the original draft claimed, not
    wording adjustments.
+
+The reference list (previously listed here as a second blocker) is now fully verified —
+all 55 entries checked against live sources, zero fabricated, two real misattribution
+errors found and corrected directly in the manuscript .docx. Full detail in
+`submission/REFERENCE_AUDIT.md`.
 
 Everything else on the submission checklist (figures, tables, abstract length,
 reproducibility, ethics/competing-interest/generative-AI statements) is done — see

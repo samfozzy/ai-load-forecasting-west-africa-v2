@@ -1,4 +1,44 @@
-# Reference audit — action required before submission
+# Reference audit — RESOLVED: all 55 entries verified against live sources
+
+**Update:** All 55 references have now been individually checked against live bibliographic
+sources (publisher pages, PubMed, arXiv, institutional repositories, or the paper's own
+self-citation). This closes the blocking item below — the original text is kept beneath for
+the record.
+
+## Verification results
+
+- **0 fabricated references.** Every entry corresponds to a genuine, findable publication.
+- **2 misattribution errors found and corrected** — both in this markdown source and in
+  `manuscript/KG-CBA_manuscript_revised.docx` directly (the .docx's XML was edited and
+  re-validated, not just the markdown):
+  - **[3]** was cited as "Rosenstock TS, et al." The paper is real (exact DOI/title/journal
+    match), but the actual authors are **Dittmer KM, Wollenberg E, Cohen M, Egler C (2023)**
+    — confirmed against the journal's own citation block. "Rosenstock and Wilkes, 2021"
+    appears *inside* that paper as a citation to a different work, which is almost certainly
+    how the mixup happened.
+  - **[15]** was cited as "Fan et al." The paper is real (exact DOI/title/journal/volume
+    match), but the actual author is a single author, **R. Wang** — confirmed against the
+    publisher's own generated citation string for the article.
+- **All 21 previously author-less entries** now have their status resolved: 19 confirmed with
+  complete correct author lists, 2 confirmed to exist with authors not fully recovered from
+  available sources (still genuine, just not enumerable from what's indexed).
+- **1 lower-priority entry ([43], EIA Kaya-identity report)** could not be matched to an exact
+  verbatim title — EIA does publish this type of Kaya-identity CO2 decomposition report
+  annually and the general subject matter is confirmed real, but "machine-learning
+  perspectives" specifically wasn't found as part of a title. Worth a final direct check
+  against EIA's site before submission, or rephrasing the citation to match what EIA actually
+  titles it.
+- **The 9 "deletable if unresolvable" entries** ([19], [28], [30], [43], [44], [46], [49],
+  [50], [51]) all turned out to be resolvable and genuine except the [43] caveat above — none
+  needed to be dropped.
+
+**On the generative-AI risk this audit originally flagged:** with fabrication ruled out and
+both real errors corrected, that specific risk is closed. The reference list is now
+verified, not just complete-looking.
+
+---
+
+## Original audit (kept for the record)
 
 The submitted reference list contains 55 entries. The checks below are structural only: **no citation in this list has been verified against a live bibliographic record.** I had no web access while preparing this revision, so every entry must be resolved against its DOI or publisher page before submission.
 

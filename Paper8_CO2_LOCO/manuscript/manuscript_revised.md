@@ -428,7 +428,7 @@ During the preparation of this work the authors used Claude (Anthropic) to assis
 
 [2] Friedlingstein P, O'Sullivan M, Jones MW, Andrew RM, Hauck J, Landschützer P, Le Quéré C, Li H, Luijkx IT, Olsen A, et al. Global Carbon Budget 2024. Earth System Science Data 2025;17:965-1039.
 
-[3] Rosenstock TS, et al. How good is the data for tracking countries' agricultural greenhouse gas emissions? Making use of multiple national greenhouse gas inventories. Frontiers in Sustainable Food Systems 2023;7:1156822. https://doi.org/10.3389/fsufs.2023.1156822
+[3] Dittmer KM, Wollenberg E, Cohen M, Egler C. How good is the data for tracking countries' agricultural greenhouse gas emissions? Making use of multiple national greenhouse gas inventories. Frontiers in Sustainable Food Systems 2023;7:1156822. https://doi.org/10.3389/fsufs.2023.1156822
 
 [4] Mostefaoui M, Ciais P, McGrath MJ, Peylin P, Patra PK, Ernst Y. Greenhouse gas emissions and their trends over the last three decades across Africa. Earth System Science Data 2024;16:245-275. https://doi.org/10.5194/essd-16-245-2024
 
@@ -452,7 +452,7 @@ During the preparation of this work the authors used Claude (Anthropic) to assis
 
 [14] A hybrid CNN-BiLSTM-attention model with feature engineering for accurate carbon emission forecasting. Air Quality, Atmosphere & Health 2026. https://doi.org/10.1007/s11869-026-01954-1
 
-[15] Fan et al. Carbon emission prediction for gas power plants based on deep learning under small-sample conditions. Concurrency and Computation: Practice and Experience 2026;38. https://doi.org/10.1002/cpe.70591
+[15] Wang R. Carbon emission prediction for gas power plants based on deep learning under small-sample conditions. Concurrency and Computation: Practice and Experience 2026;38. https://doi.org/10.1002/cpe.70591
 
 [16] Hybrid neural network-based maritime carbon dioxide emission prediction incorporating dynamics for enhanced accuracy. Applied Sciences 2025;15(9):4654. https://doi.org/10.3390/app15094654
 

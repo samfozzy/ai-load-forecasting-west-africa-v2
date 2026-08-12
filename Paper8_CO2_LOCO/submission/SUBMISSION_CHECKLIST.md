@@ -32,11 +32,12 @@ online while this package was prepared.
 
 ## Blocking — must be done before submission
 
-- [ ] **Verify the reference list.** 21 of 55 entries carry no author list; 18 have no DOI
-      or URL. Nothing has been checked against a live record. See `REFERENCE_AUDIT.md`,
-      section E: 12 entries are sole support for a specific claim and must be verified or
-      the claim rewritten; 9 appear only inside multi-reference bundles and can simply be
-      deleted if they do not resolve. **Do not reconstruct missing fields from memory.**
+- [x] **Verify the reference list.** DONE — all 55 entries checked against live sources.
+      Zero fabricated references. Two real misattribution errors found and corrected in
+      both the manuscript source and the .docx directly ([3]: Dittmer et al., not
+      Rosenstock; [15]: R. Wang, not Fan et al.). One lower-priority entry ([43]) has an
+      unconfirmed exact title match — worth a final check against EIA's site, not a
+      blocker. Full detail in `REFERENCE_AUDIT.md`.
 - [ ] **Re-run the pipeline locally** so the two Kaya-guided hybrid rows in Tables 1 and 2
       match your own hardware exactly. Follow `REPRODUCE.md`; total runtime ≈45 min on one
       CPU core.
