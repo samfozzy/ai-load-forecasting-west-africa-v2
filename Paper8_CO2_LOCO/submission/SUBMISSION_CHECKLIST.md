@@ -18,7 +18,9 @@ online while this package was prepared.
       300 dpi, all within PLOS bounds (789–2250 px wide, ≤2625 px tall, all under 10 MB).
       Seven were downscaled from the draft PNGs, which exceeded the width limit.
 - [x] **Tables** — 12, all in-text and editable (not images)
-- [x] **Data availability statement** — describes what is actually shipped
+- [x] **Data availability statement** — describes what is actually shipped, and now
+      includes a real, live, public link (previously described contents with no URL —
+      see "Mechanical steps" below for the fix and what still remains)
 - [x] **Competing interests statement** — present
 - [x] **Generative-AI declaration** — present and correctly scoped
 - [x] **Reproducibility** — `build_panel.py` regenerates the analysis panel from the raw
@@ -68,8 +70,18 @@ online while this package was prepared.
 - [ ] Upload each figure as a **separate file**; run PLOS's PACE tool to confirm compliance
 - [ ] Check figure **captions are in the manuscript text**, not embedded in the image files
 - [ ] Confirm the **preprint** position (PLOS permits preprints; posting one is optional)
-- [ ] Deposit code and data in a **permanent repository with a DOI** (Zenodo or OSF) and
-      cite that DOI in the data availability statement — a bare GitHub link is weaker
+- [x] **Data and code are now actually linked**, not just described. The manuscript
+      previously said "the supplementary repository contains..." with no URL at all —
+      PLOS requires describing *where* data can be found, which an undescribed location
+      cannot satisfy. Fixed: https://github.com/samfozzy/kg-cba-loco-co2-reproducibility
+      is now live, public, and cited directly in the Data and Code Availability section
+      (in both the manuscript source and the .docx itself).
+- [ ] **Still pending, not done by the above**: deposit the same content in a
+      **permanent repository with a DOI** (Zenodo or OSF) and cite that DOI instead of
+      (or alongside) the GitHub link — a bare GitHub link is weaker than a DOI, since
+      GitHub repos can be renamed, moved, or deleted in ways a DOI can't. Zenodo has a
+      one-click GitHub-repository-archiving integration that would work directly against
+      the link above.
 
 ## Known limitations, disclosed in the manuscript
 
