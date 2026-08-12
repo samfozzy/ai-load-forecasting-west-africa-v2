@@ -1,4 +1,5 @@
 import json
+import os
 import equations as eq
 
 mapping = {}
@@ -25,7 +26,8 @@ inline_keys = ['g_it','T_it','bar_T_i','bar_T','Delta_T_it','tilde_T_it','tilde_
 for k in inline_keys:
     mapping[f'INLEQ:{k}'] = eq.eq_inline(k)
 
-with open('omml_mapping.json', 'w', encoding='utf-8') as f:
+out_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'omml_mapping.json')
+with open(out_path, 'w', encoding='utf-8') as f:
     json.dump(mapping, f, ensure_ascii=False)
 
-print(f'Wrote {len(mapping)} entries to omml_mapping.json')
+print(f'Wrote {len(mapping)} entries to {out_path}')

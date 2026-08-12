@@ -20,10 +20,10 @@ def r(text, upright=False, double_struck=False):
     props = ''
     if upright or double_struck:
         props = '<m:rPr>'
-        if upright:
-            props += '<m:nor/><m:sty m:val="p"/>'
         if double_struck:
             props += '<m:scr m:val="double-struck"/>'
+        if upright:
+            props += '<m:sty m:val="p"/>'
         props += '</m:rPr>'
     return f'<m:r>{props}<m:t>{esc(text)}</m:t></m:r>'
 
@@ -60,8 +60,8 @@ def frac(num_xml, den_xml):
     return f'<m:f><m:fPr><m:type m:val="bar"/></m:fPr><m:num>{num_xml}</m:num><m:den>{den_xml}</m:den></m:f>'
 
 def delim(inner_xml, open_ch='(', close_ch=')'):
-    return (f'<m:d><m:dPr><m:begChr m:val="{open_ch}"/><m:endChr m:val="{close_ch}"/>'
-            f'<m:sepChr m:val=""/><m:grow/></m:dPr><m:e>{inner_xml}</m:e></m:d>')
+    return (f'<m:d><m:dPr><m:begChr m:val="{open_ch}"/>'
+            f'<m:sepChr m:val=""/><m:endChr m:val="{close_ch}"/><m:grow/></m:dPr><m:e>{inner_xml}</m:e></m:d>')
 
 def nary_int(lower_xml, upper_xml, integrand_xml):
     """Definite integral with limits."""
