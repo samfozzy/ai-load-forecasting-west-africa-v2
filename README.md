@@ -18,7 +18,7 @@ scripts, figures, and results for that paper.
 | `Paper6_Hybrid_AI_Renewable_Transition/` | Hybrid Artificial Intelligence for Forecasting the Global Renewable Energy Transition |
 | `Paper7_FertiGuard-AI/` | FertiGuard-AI: fertilizer import forecasting and food-security vulnerability assessment |
 | `Paper8_CO2_LOCO/` | Kaya-guided hybrid deep learning for leave-country-out CO₂ estimation (target: PLOS Climate) |
-| `Paper9_ClimateEconomy/` | Temperature-growth / climate-economy relationships |
+| `Paper9_ClimateEconomy/` | Theory-guided ML for the temperature-growth damage surface: a specification audit across 133 countries (target: PLOS Climate) |
 | `Paper10_AfricaElectricity/` | African electricity-transition archetypes |
 
 Private repository — publication-track research, not yet all publicly released.
