@@ -7,6 +7,8 @@ const {Document, Packer, Paragraph, TextRun, HeadingLevel, AlignmentType, ImageR
 
 const FIG = 'figs/';
 const FONT = 'Times New Roman';
+const OMML_MAP = JSON.parse(fs.readFileSync('code/omml_mapping.json', 'utf8'));
+const EQ7_ROWS = OMML_MAP['EQ7_ROWS'];
 const dims = JSON.parse(cp.execSync(
   `python3 -c "import os,json;from PIL import Image;print(json.dumps({f:Image.open('figs/'+f).size for f in os.listdir('figs')}))"`
 ).toString());
@@ -207,9 +209,26 @@ while (i < lines.length) {
   }
   if (t.startsWith('## ')) { add(H1(t.slice(3))); continue; }
   if (t.startsWith('### ')) { add(H2(t.slice(4))); continue; }
-  if (t.startsWith('EQ ')) {
-    add(new Paragraph({alignment: AlignmentType.CENTER, spacing: {before: 90, after: 90},
-      children: [new TextRun({text: t.slice(3), size: 21, font: 'Consolas'})]}));
+  if (/^DISPLAYEQ:\d+$/.test(t)) {
+    add(new Paragraph({alignment: AlignmentType.CENTER, spacing: {before: 120, after: 120},
+      children: [new TextRun({text: '@@' + t + '@@'})]}));
+    continue;
+  }
+  if (t === 'EQ7TABLE') {
+    const rows = EQ7_ROWS.map((pair, idx) => new TableRow({children: [
+      new TableCell({width: {size: 62, type: WidthType.PERCENTAGE},
+        margins: {top: 60, bottom: 60, left: 120, right: 120},
+        children: [new Paragraph({children: [new TextRun({text: '@@EQ7ROW:' + idx + '@@'})]})]}),
+      new TableCell({width: {size: 38, type: WidthType.PERCENTAGE},
+        margins: {top: 60, bottom: 60, left: 120, right: 220},
+        children: [new Paragraph({children: runs(pair[1], {italics: true, size: 19})})]}),
+    ]}));
+    add(new Table({width: {size: 100, type: WidthType.PERCENTAGE},
+      borders: {top: {style: BorderStyle.NONE}, bottom: {style: BorderStyle.NONE},
+                left: {style: BorderStyle.NONE}, right: {style: BorderStyle.NONE},
+                insideHorizontal: {style: BorderStyle.NONE}, insideVertical: {style: BorderStyle.NONE}},
+      rows}));
+    add(new Paragraph({spacing: {after: 160}, children: []}));
     continue;
   }
   if (t.startsWith('> ')) {
@@ -247,4 +266,8 @@ const doc = new Document({
 Packer.toBuffer(doc).then(b => {
   fs.writeFileSync('DamageSurface_manuscript_revised.docx', b);
   console.log('written', b.length, 'bytes;', body.length, 'block elements');
+  // Splice real OMML equations in place of the @@DISPLAYEQ/INLEQ/EQ7ROW@@
+  // markers above. This used to be a separate, easy-to-forget manual step -
+  // now it always runs as part of the build itself.
+  cp.execSync('python3 code/splice_equations.py DamageSurface_manuscript_revised.docx', {stdio: 'inherit'});
 });

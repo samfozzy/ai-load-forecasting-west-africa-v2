@@ -251,12 +251,19 @@ try:
         docx('present: ' + good[:22], good)
 
     # structural integrity
+    def _cell_nonempty(c):
+        # cell.text only reads plain <w:t> runs - it cannot see <m:oMath> content,
+        # so a cell that is purely a math symbol (e.g. a nomenclature entry with no
+        # surrounding prose) reads as empty even though the equation is genuinely
+        # there and renders correctly in Word. Check for OMML presence too.
+        return bool(c.text.strip()) or ('math+xml' in c._tc.xml or '<m:oMath' in c._tc.xml)
+
     logic('docx 14 images', len(_d.inline_shapes) == 14, len(_d.inline_shapes))
-    logic('docx 4 tables', len(_d.tables) == 4, len(_d.tables))
+    logic('docx 5 tables', len(_d.tables) == 5, len(_d.tables))
     logic('docx no empty cells',
-          not any(not c.text.strip() for tb in _d.tables for r in tb.rows for c in r.cells))
+          not any(not _cell_nonempty(c) for tb in _d.tables for r in tb.rows for c in r.cells))
     logic('docx nomenclature symbols',
-          all(r.cells[0].text.strip() for r in _d.tables[0].rows))
+          all(_cell_nonempty(r.cells[0]) for r in _d.tables[0].rows))
     import re as _re
     logic('docx 13 captions',
           len([x for x in DT.split('\n') if _re.match(r'^Figure \d+\. ', x)]) == 13)
